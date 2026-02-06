@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1"> <!--Set width to screen width-->
+        <!--Bootstrap-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>AirIncidents</title>
+    </head>
+
+    <body style="background-color: #cce6ff; color: white;"> <!--Sky Blue color for background-->
+
+        <!--Navigation Bar-->
+        <nav class="navbar navbar-dark navbar-aviation fixed-top px-3">
+            <a class="navbar-brand" href="index.html">
+                <img src="AirIncidents_Logo.png" height="75" alt="Logo"> AirIncidents
+            </a>
+
+            <div class="ms-auto d-flex gap-2">
+                <a class="btn btn-outline-light" href="index.html">Home</a>
+                <a class="btn btn-outline-light" href="gallery.html">Gallery</a>
+                <a class="btn btn-outline-light" href="about.html">About</a>
+            </div>
+        </nav>
+
+        <!--Welcome blurb-->
+        <section id="home" class="home-card-spacing">
+            <div class="container text-center">
+                <div class="card home-card">
+                    <div class="card mx-auto" style="max-width: 1000px; border-radius: 15px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);">
+                        <div class="card-body">
+                            <h1 class="card-title mb-3">Welcome to AirIncidents</h1>
+                            <p class="card-text mb-4">
+                                Dive into the stories behind some of the world's most infamous aviation incidents. Learn what actually happened
+                                and how it changed flying forever. Explore real incidents, real reports, and the impact of these incidents.
+                                Uncover the events that reshaped aviation and changed safety to influence how we fly today.
+                            </p>
+                            <a href="gallery.html" class="btn btn-lg gallery-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Additional Elements (Image and About blurb)-->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+
+                    <!-- Image -->
+                    <div class="col-md-6">
+                        <div class="card info-card text-center p-3 h-100">
+                            <img src="aircraft.jpg" class="img-fluid rounded mb-2" alt="Commercial aircraft in flight">
+                            <div class="caption-text"> <!--Caption provided by Unsplash-->
+                                Photo by
+                                <a href="https://unsplash.com/@snowjam?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">
+                                    John McArthur
+                                </a>
+                                on
+                                <a href="https://unsplash.com/photos/white-pia-airplane-U0ReKqOL6Ss?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">
+                                    Unsplash
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- About blurb -->
+                    <div class="col-md-6">
+                        <div class="card info-card p-4 h-100">
+                            <div class="text-center">
+                                <img src="AirIncidents_Logo.png" alt="AirIncidents Logo" class="logo">
+                                <h2 class="mb-3">What is AirIncidents?</h2>
+                            </div>
+                            <p style="white-space: pre-line">
+                                AirIncidents is a free, online gallery of the major aviation incidents in history.
+                                This website is developed and mantained by Aadi Shah. Click below to learn more.
+                            </p>
+                            <a href="about.html" class="btn btn-outline-dark mt-2">
+                                Learn More About AirIncidents →
+                            </a>
+                        </div>
+                    </div>
+                    <!--Accessibility-->
+                    <label>
+                        <input type="checkbox" id="spacing">
+                        Increase line spacing?
+                    </label>
+                </div>
+            </div>
+        </section>
+    </body>
+
+</html>

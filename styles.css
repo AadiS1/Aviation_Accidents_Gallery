@@ -1,0 +1,116 @@
+body {
+    padding-top: 60px;
+}
+
+.navbar-aviation {
+    background-color: #00308F;
+    /* US Air Force Blue Color */
+}
+
+.gallery-btn {
+    background-color: #004F98;
+    /* US Air Force Academy Blue Color */
+    color: white;
+    border: none;
+}
+
+.gallery-btn:hover {
+    background-color: #0066cc;
+    /* slightly brighter on hover */
+}
+
+.home-card {
+    max-width: 1000px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    margin: 0 auto;
+}
+
+.home-card-spacing {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.info-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.info-card h2 {
+    color: #152238;
+    /* Navy Blue*/
+}
+
+.info-card p {
+    color: #333;
+}
+
+.caption-text {
+    font-size: 0.85rem;
+    color: #555;
+    font-style: italic;
+}
+
+.logo {
+    width: 168.5px;
+    height: 168.5px;
+}
+
+@media (max-width: 768px) {
+
+    /* For moblie users */
+    .logo {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    background: #b3dcff;
+    color: #333;
+    font-size: 0.9rem;
+    border-top: 1px solid #99d;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 10px 10px 0 0;
+}
+
+.map-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+    background: #cce7ff;
+}
+
+.map {
+    width: 100%;
+    height: 100%;
+    height: auto;
+    max-width: 2000px;
+}
+
+.plane {
+    cursor: pointer;
+    filter: drop-shadow(0 0 6px rgba(255, 0, 0, 0.7));
+    transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.plane:hover {
+    filter: drop-shadow(0 0 12px rgba(255, 120, 0, 0.9));
+}
+
+body:has(#spacing:checked) { /* Increases Line Spacing*/
+  line-height: 3;
+}
+
+label {
+    color: black;
+}
